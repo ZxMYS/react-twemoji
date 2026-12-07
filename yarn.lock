@@ -3,8 +3,8 @@
 
 
 "@babel/cli@^7.4.4":
-  version "7.29.7"
-  resolved "https://registry.yarnpkg.com/@babel/cli/-/cli-7.29.7.tgz#ae6bd1b11ede44b46ea5624892f62724c4a20ccb"
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/cli/-/cli-7.29.17.tgz#c9107e9c500fc6796c4327f02427976021a58314"
   dependencies:
     "@jridgewell/trace-mapping" "^0.3.28"
     commander "^6.2.0"
